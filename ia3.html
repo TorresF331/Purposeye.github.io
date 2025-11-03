@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Purposeye | Tu propósito, tu meta, tu salud mental</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Purposeye - Landing page para universitarios que quieren combatir la adicción digital y descubrir su propósito y metas.">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fff;
+      color: #222;
+    }
+
+    header {
+      background: #da2129;
+      color: #fff;
+      padding: 3rem 0 2rem 0;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 6px 24px -8px #d4303c80;
+    }
+
+    .eye-logo {
+      margin: 0 auto 1.2rem auto;
+      width: 150px;
+      height: 100px;
+      background: #fff;
+      border-radius: 50%;
+      border: 5px solid #da2129;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 14px 0 #da212935;
+    }
+    .eye-pupil {
+      width: 35px;
+      height: 60px;
+      background: #da2129;
+      border-radius: 50%;
+    }
+    h1 {
+      margin: 0 0 0.5em 0;
+      font-size: 2.6em;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      font-size: 1.3em;
+      font-weight: 400;
+      margin-bottom: 1.1em;
+    }
+
+    .hero-img {
+      width: 220px;
+      margin: 1em auto 2em auto;
+      border-radius: 18px;
+      box-shadow: 0 0 18px #d4303c40;
+      display: block;
+    }
+    /* CAMBIAR IMAGEN PRINCIPAL UNIVERSITARIOS */
+    
+    section {
+      max-width: 900px;
+      margin: 2.2em auto;
+      padding: 0 1.6em;
+    }
+    .intro {
+      text-align: center;
+      margin-bottom: 2em;
+    }
+    .intro p {
+      font-size: 1.16em;
+      line-height: 1.7;
+    }
+    .facts {
+      background: #fff4f6;
+      border-left: 8px solid #da2129;
+      padding: 1.4em 1em;
+      border-radius: 14px;
+      margin-bottom: 2.2em;
+      font-size: 1.08em;
+      box-shadow: 0 2px 10px #da212935;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2em;
+      margin-bottom: 2em;
+      justify-content: center;
+    }
+    .feature {
+      flex: 1 1 280px;
+      background: #fbe1e4;
+      border-top: 6px solid #da2129;
+      border-radius: 18px;
+      padding: 1.7em 1.2em;
+      text-align: left;
+      min-width: 220px;
+      box-shadow: 0 0 10px #da212920;
+      margin-bottom: 0.7em;
+    }
+    .feature-title {
+      color: #da2129;
+      font-weight: 700;
+      font-size: 1.22em;
+      margin-bottom: 0.46em;
+    }
+    .comparisons {
+      background: #ffe8ea;
+      border-radius: 10px;
+      padding: 1.2em 1em;
+      text-align: left;
+      margin: 2em 0;
+      border-left: 8px solid #da2129;
+      box-shadow: 0 2px 14px #d4303c25;
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1em;
+      font-size: 1em;
+    }
+    .comparison-table th, .comparison-table td {
+      padding: 0.75em 0.5em;
+      border-bottom: 1px solid #e6a2aa;
+      text-align: center;
+    }
+    .comparison-table th {
+      background: #da2129;
+      color: #fff;
+    }
+    .comparison-table td {
+      background: #fff;
+    }
+
+    .quote, .testimonials {
+      background: #fbe1e4;
+      border-left: 8px solid #da2129;
+      margin: 2em 0;
+      padding: 1.3em 1.1em;
+      font-style: italic;
+      border-radius: 14px;
+    }
+    .testimonials {
+      background: #fff4f2;
+      border-left: 6px solid #da2129;
+      font-style: initial;
+    }
+    .testimonial-card {
+      margin-bottom: 1.2em;
+      padding-bottom: 0.5em;
+      border-bottom: 1px solid #ffdbe3;
+    }
+    .cta-section {
+      text-align: center;
+      margin: 4em auto 2em auto;
+    }
+    .cta-btn {
+      background: #da2129;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 40px;
+      padding: 1.1em 2.8em;
+      font-size: 1.22em;
+      letter-spacing: .5px;
+      box-shadow: 0 6px 22px #da212930;
+      cursor: pointer;
+      margin-bottom: 1em;
+      transition: background .2s;
+    }
+    .cta-btn:hover {
+      background: #a5131b;
+    }
+    .sources {
+      font-size: 0.97em;
+      color: #555;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+    }
+    footer {
+      background: #da2129;
+      color: #fff;
+      text-align: center;
+      padding: 1.3em 0;
+      margin-top: 2em;
+      font-size: 0.97em;
+      letter-spacing: 0.3px;
+    }
+    @media (max-width: 650px) {
+      .features { flex-direction: column; }
+      .feature { min-width: unset; }
+      section, .intro, .facts, .comparisons { padding: 0 0.5em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eye-logo">
+      <div class="eye-pupil"></div>
+    </div>
+    <h1>PURPOSEYE</h1>
+    <div class="subtitle">Tu propósito, tu meta, tu salud mental.<br>Vence la procrastinación, crea tu camino.</div>
+    <!-- IMAGEN PRINCIPAL: CAMBIAR src POR UNIVERSITARIOS -->
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSftCSp3VVtAyRu9QmGFozANUXuIw87bieDWOJepnfzZFyjR4w/viewform?usp=dialog" target="_blank"> <button class="cta-btn">¡Unete a la lista de espera!</button> </a>
+    <!-- FIN IMAGEN PRINCIPAL -->
+  </header>
+  <section>
+    <div class="intro">
+      <p>
+        ¿Te has sentido perdido, bloqueado o sin rumbo, incluso con el celular en la mano?<br>
+        No eres la única persona. La crisis de identidad y la procrastinación digital afectan hoy a miles de jóvenes universitarios en Perú. Lo confirman los datos:
+      </p>
+    </div>
+    <div class="facts">
+      <ul>
+        <li>
+          <b>Procil Flores (2022)</b>: “El sentido de vida se asocia inversamente a la procrastinación académica, permitiendo afrontar desafíos con mayor seguridad”.
+        </li>
+        <li>
+          <b>Quispe Pariona (2022)</b>: “A mayor dependencia al móvil, mayor procrastinación académica en universitarios”.
+        </li>
+        <li>
+          <b>Castro & Mahamud (2017)</b>: “Más de la mitad de los estudiantes tienen problemas de autorregulación relacionados al uso de internet, ligados a la procrastinación”.
+        </li>
+      </ul>
+    </div>
+    <div class="comparisons">
+      <b>¿Por qué las apps de bloqueo NO resuelven el problema?</b>
+      <table class="comparison-table">
+        <tr>
+          <th></th>
+          <th>Apps de bloqueo</th>
+          <th>PURPOSEYE</th>
+        </tr>
+        <tr>
+          <td>¿Bloquean el celular?</td>
+          <td>Sí</td>
+          <td>Sí, pero solo si lo necesitas.</td>
+        </tr>
+        <tr>
+          <td>¿Trabajan tu propósito y metas?</td>
+          <td>No</td>
+          <td>Sí, con reflexión personalizada.</td>
+        </tr>
+        <tr>
+          <td>¿Mensajes llegan al corazón?</td>
+          <td>No, suelen ser genéricos</td>
+          <td>Sí, son adaptados a ti y tus valores.</td>
+        </tr>
+        <tr>
+          <td>¿Ayuda a autodescubrirse?</td>
+          <td>No</td>
+          <td>Sí, te orienta a encontrar quién eres.</td>
+        </tr>
+        <tr>
+          <td>¿Motiva a largo plazo?</td>
+          <td>Poco – pierde efecto</td>
+          <td>Sí – orientado a cambio real</td>
+        </tr>
+      </table>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-title">Botón flotante inteligente</div>
+        <p>Siempre visible. Al tocarlo, accedes a preguntas de reflexión personal y motivación, justo cuando más lo necesitas.<br>
+        <!-- IMAGEN: Botón flotante en pantalla -->
+        <img src="boton_flotante.png" alt="Botón flotante propósito" style="width:100%;margin-top:1em;border-radius:12px;">
+        <!-- Cambia "boton_flotante.jpg" si lo necesitas -->
+        </p>
+      </div>
+      <div class="feature">
+        <div class="feature-title">Acompañamiento emocional y metas</div>
+        <p>Define tus metas, tu propósito y tus valores. Los microtextos motivadores estarán hechos para ti. <br>
+        <!-- IMAGEN: Metas/y salud mental joven universitarios -->
+        <img src="salud_mental_metas.png" alt="Salud mental, universitarios, metas" style="width:100%;margin-top:1em;border-radius:12px;">
+        </p>
+      </div>
+      <div class="feature">
+        <div class="feature-title">Tu progreso, tu historia</div>
+        <p>Registra tus logros y tu evolución semanal.<br>
+        Refuerza hábitos positivos y vence la procrastinación.<br>
+        <!-- IMAGEN: Progreso, gráfico de metas -->
+        <img src="progreso.png" alt="Progreso universitario" style="width:100%;margin-top:1em;border-radius:12px;">
+        </p>
+      </div>
+    </div>
+    <div class="quote">
+      “Los mensajes genéricos y los bloqueos automáticos no llegan al corazón. Purposeye busca lo que realmente te motiva.”
+    </div>
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <b>Ana, 22 años – Psicología:</b> “Antes sólo bloqueaba apps, pero Purposeye me ayudó a entender por qué procrastinaba. Ahora siento que mi tiempo tiene sentido.”
+      </div>
+      <div class="testimonial-card">
+        <b>Martín, 19 años – Economía:</b> “Las preguntas me ayudaron a ponerme metas sencillas y crecer más allá del celular.”
+      </div>
+    </div>
+    <div class="cta-section">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSftCSp3VVtAyRu9QmGFozANUXuIw87bieDWOJepnfzZFyjR4w/viewform?usp=dialog" target="_blank"> <button class="cta-btn">Descargar Purposeye</button> </a>
+      <p>Comienza hoy a conocerte, planear tu vida y vencer el ciclo digital.<br>Enfocado en jóvenes universitarios que quieren avanzar.</p>
+      <!-- IMAGEN FINAL: Universitarios felices, propósito activado -->
+      <img src="universitarios_final.jpg" alt="Universitarios felices con propósito" style="width:200px;margin:1em auto;border-radius:15px;">
+      <!-- Cambia "universitarios_final.jpg" por la imagen que prefieras -->
+      <div class="sources">
+        <b>Fuentes científicas:</b>
+        <br>Procil Flores, D. P. (2022). <a href="https://repositorio.continental.edu.pe/bitstream/20.500.12394/11799/1/IV_FHU_501_TE_Procil_Flores_2022.pdf" target="_blank">Sentido de vida y procrastinación académica</a>
+        <br>Quispe Pariona, C. M. (2022). <a href="https://repositorio.autonoma.edu.pe/bitstream/handle/20.500.13067/2168/Quispe%20Pariona,%20Carmen%20Margarita.pdf?sequence=5&isAllowed=y" target="_blank">Dependencia al móvil y procrastinación académica</a>
+        <br>Castro, S., & Mahamud, K. (2017). <a href="https://www.unife.edu.pe/publicaciones/revistas/psicologia/2017_2/PROCRASTINACI%C3%93N.pdf" target="_blank">Procrastinación académica y adicción a internet</a>
+      </div>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Purposeye.<br>
+    Página creada para estudiantes universitarios que quieren descubrir su propósito.<br>
+    <b>Esta landing page es solo una propuesta de validación. Porpuseye estará disponible en un futuro</b>
+  </footer>
+</body>
+</html>
